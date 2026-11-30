@@ -1,5 +1,6 @@
 ---
 layout: default
+description: Master's student in computer science at UMass Amherst, interested in reasoning and memory in humans and language models.
 ---
 
 <link rel="stylesheet" href="/assets/style.css">
@@ -12,7 +13,7 @@ layout: default
     <h2>About Me</h2>
     <div class="contact"><a href="mailto:haiderazeem27@gmail.com">email</a><span class="sep">|</span><a href="https://drive.google.com/file/d/1Vkf36DR5LPv-URxhBoGr6nOFMfkbeoFZ/view?usp=sharing" target="_blank">cv</a><span class="sep">|</span><a href="https://www.linkedin.com/in/muhammad-azeem-haider" target="_blank">linkedin</a><span class="sep">|</span><a href="https://github.com/muhammadazeemhaider" target="_blank">github</a></div>
     <p>
-      Hi, I'm Muhammad Azeem Haider. I am a master's student in computer science at the University of Massachusetts Amherst. I am a student researcher at the <a href="https://ciir.cs.umass.edu/" target="_blank">Center for Intelligent Information Retrieval</a> and am currently also working with <a href="https://people.cs.umass.edu/~hava/" target="_blank">Prof. Hava Siegelmann</a>. 
+      Hi, I'm Muhammad Azeem Haider. I am a master's student in computer science at the University of Massachusetts Amherst. I am a student researcher at the <a href="https://ciir.cs.umass.edu/" target="_blank">Center for Intelligent Information Retrieval</a> and am currently also working with <a href="https://people.cs.umass.edu/~hava/" target="_blank">Prof. Hava Siegelmann</a>. UMass Amherst also wrote a <a href="https://www.cics.umass.edu/stories/azeem-haider" target="_blank" rel="noopener">story</a> about my journey.
     </p>
     <p>
     I'm broadly interested in reasoning and memory in humans and language models. In particular, I am interested in the relationship between language models and human cognition, and how insights from one can help advance our understanding of the other. This is a direction I hope to explore further in the future.
@@ -32,7 +33,6 @@ layout: default
   <li><a href="/reading">Things I find interesting</a>: papers, essays and resources by others</li>
   <li><a href="Notes/01">Genius</a></li>
   <li><a href="Notes/02">The Society of Mind</a></li>
-  <li>I was featured in a <a href="https://www.cics.umass.edu/stories/azeem-haider" rel="noopener">UMass Amherst story</a> about my journey.</li>
 </ul>
 
 <h2>Publications from Undergrad</h2>
@@ -49,22 +49,18 @@ layout: default
 <h2>Awards and Grants</h2>
 <ul>
   <li>
-    Recipient of 100% undergraduate merit scholarship (2020–2024)
-    <a href="https://habib.edu.pk/admissions/hutops/" target="_blank">Habib University TOPS Scholar</a>
+    <a href="https://habib.edu.pk/admissions/hutops/" target="_blank">TOPS Scholarship</a>, Habib University: full merit scholarship for undergraduate studies (2020–2024)
   </li>
   <li>
-    Recipient of the
-    <a href="https://www.hertie-school.org/en/study/data-for-good-scholarship" target="_blank">Data for Good</a>
-    scholarship at Hertie School, Germany, valued at £36,500 (Opted not to accept)
+    <a href="https://www.hertie-school.org/en/study/data-for-good-scholarship" target="_blank">Data for Good Scholarship</a>, Hertie School, Germany: £36,500 (declined)
   </li>
   <li>
-    Recipient of the
     <a href="https://www.ukaadc.com/" target="_blank">University of Karachi Alumni Association Scholarship</a>
   </li>
 </ul>
 
 <div class="center">
-  <em>Updated on November 26th, 2026</em>
+  <em>Last updated {{ site.time | date: "%B %-d, %Y" }}</em>
 </div>
 
 </main>
