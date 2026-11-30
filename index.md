@@ -26,12 +26,12 @@ layout: default
 
 <h2>Notes</h2>
 <p>
-  Quotes from a book, a blogpost or an essay I really liked. Occasionally, something I wrote myself.
+  Excerpts from books I've enjoyed, a few things I've written, and a list of papers and essays by others that I find interesting.
 </p>
 <ul>
+  <li><a href="/reading">Things I find interesting</a>: papers, essays and resources by others</li>
   <li><a href="Notes/01">Genius</a></li>
   <li><a href="Notes/02">The Society of Mind</a></li>
-  <li><a href="https://nsaphra.net/post/uncanny/" rel="noopener">Life on the Uncanny Precipice</a> ↗</li>
   <li>I was featured in a <a href="https://www.cics.umass.edu/stories/azeem-haider" rel="noopener">UMass Amherst story</a> about my journey.</li>
 </ul>
 

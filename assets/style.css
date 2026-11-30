@@ -150,6 +150,51 @@ a:hover {
   color: var(--muted);
 }
 
+/* ---------- Reading list ---------- */
+.filters {
+  margin-bottom: 24px;
+  color: var(--muted);
+}
+
+.filters .sep {
+  margin: 0 10px;
+  color: var(--muted);
+}
+
+.filter {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--link);
+  cursor: pointer;
+}
+
+.filter:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
+.filter.active {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.reading-list li {
+  margin-bottom: 18px;
+}
+
+.reading-list .meta {
+  font-size: 0.95em;
+}
+
+.reading-list .tags {
+  font-size: 0.85em;
+  font-style: italic;
+  color: var(--muted);
+}
+
 /* ---------- Theme toggle ---------- */
 .theme-toggle {
   position: fixed;
