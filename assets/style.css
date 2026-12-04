@@ -138,6 +138,10 @@ a:hover {
   font-size: 0.95em;
 }
 
+.contact .email {
+  font-size: 1.05em;
+}
+
 .contact a,
 .contact a:visited {
   color: var(--link);
